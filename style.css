@@ -1,0 +1,228 @@
+/* style.css */
+
+/* Reset básico e tipografia */
+body {
+    font-family: Roboto, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9; /* Fundo levemente cinza */
+    color: #030303;
+}
+
+/* 1. HEADER (Barra superior) */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #ff0000;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.search-bar {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+}
+
+.search-bar input {
+    padding: 8px 10px;
+    border: none;
+    width: 400px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 8px 15px;
+    background-color: #f8f8f8;
+    border: none;
+    border-left: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-profile {
+    width: 32px;
+    height: 32px;
+    background-color: #aaa;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* 2. CONTEÚDO PRINCIPAL (Main Layout) */
+main {
+    display: flex;
+    max-width: 1400px; /* Largura máxima comum do YouTube */
+    margin: 20px auto;
+    padding: 0 20px;
+    gap: 24px; /* Espaço entre as colunas */
+}
+
+/* Configuração do Flexbox para as colunas: 70/30 */
+.video-container {
+    flex: 2.5; /* Ocupa mais espaço (cerca de 70%) */
+    min-width: 0; /* Permite que o player se ajuste em telas menores */
+}
+
+.related-videos {
+    flex: 1; /* Ocupa menos espaço (cerca de 30%) */
+    min-width: 300px; /* Largura mínima para a coluna de vídeos relacionados */
+}
+
+/* PLAYER DE VÍDEO */
+.video-player {
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Proporção de tela de vídeo padrão */
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+/* DETALHES DO VÍDEO */
+.video-title {
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.video-stats-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 10px;
+}
+
+.channel-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.channel-avatar {
+    width: 40px;
+    height: 40px;
+    background-color: #ff0000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.channel-name {
+    font-weight: bold;
+    margin: 0;
+}
+
+.subscribers {
+    font-size: 12px;
+    color: #606060;
+    margin: 0;
+}
+
+.subscribe-btn {
+    background-color: #ff0000;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 2px;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.action-buttons button {
+    background-color: #f2f2f2;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 18px;
+    margin-left: 8px;
+    font-size: 14px;
+    color: #030303;
+    cursor: pointer;
+}
+
+/* DESCRIÇÃO */
+.description-box {
+    background-color: #f2f2f2;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.stats-line {
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.description-text {
+    color: #606060;
+    margin-bottom: 0;
+}
+
+/* VÍDEOS RELACIONADOS */
+.related-videos h2 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.video-card {
+    display: flex;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.thumbnail {
+    width: 168px; /* Largura padrão de miniatura do YouTube na sidebar */
+    height: 94px; /* Altura padrão */
+    background-color: #ccc; /* Cor cinza para simular a imagem */
+    margin-right: 8px;
+    flex-shrink: 0; /* Evita que a miniatura encolha */
+}
+
+.card-info {
+    flex-grow: 1;
+}
+
+.card-title {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 0 4px 0;
+    line-height: 1.2;
+    overflow: hidden; /* Simula o corte de texto */
+}
+
+.card-channel, .card-views {
+    font-size: 12px;
+    color: #606060;
+    margin: 0;
+}
